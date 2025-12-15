@@ -1,0 +1,8 @@
+.first{
+    padding: 15px;
+    z-index: 9999;
+}
+
+.collapse{
+    left: 500px;
+}

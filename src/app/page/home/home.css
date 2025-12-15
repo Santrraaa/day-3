@@ -1,0 +1,40 @@
+.about{
+    padding: 30px;
+}
+
+h2{
+    color: rgb(32, 107, 161);
+}
+
+.imgg{
+    padding: 20px;
+}
+
+.success{
+    margin-left:30px;
+}
+
+.cards{
+    display: flex;
+}
+
+.card{
+     width: 20rem; 
+     border: 3px solid rgb(32, 107, 161);
+}
+
+.contact-box{
+    color:rgb(32, 107, 161) ;
+    margin-left: 10px; 
+    padding:30px ;
+}
+
+.contact-us{
+    background-color: rgb(32, 107, 161);
+    color: white;
+    padding: 8px;
+    border-radius: 40px;
+    width: 140px;
+    height: 40px;
+    text-align: center;
+}

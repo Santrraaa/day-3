@@ -1,0 +1,20 @@
+.names-services{
+   text-align: center;
+   justify-content: center;
+   display: flex; 
+   background-color:rgb(32, 107, 161);
+   color: white;
+   padding: 15px;
+}
+
+.btn{
+    background-color: rgb(32, 107, 161);
+}
+
+body{
+    padding-top: 60px;
+}
+
+h2{
+    color: rgb(32, 107, 161); padding: 20px;
+}
